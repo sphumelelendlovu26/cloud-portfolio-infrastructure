@@ -5,6 +5,6 @@ terraform {
     key                  = "portfolio.tfstate"
 
     use_azuread_auth = true
-    use_cli           = true
+    use_cli          = true
   }
 }
